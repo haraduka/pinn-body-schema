@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://haraduka.github.io/pinn-body-schema/sitemap.xml
